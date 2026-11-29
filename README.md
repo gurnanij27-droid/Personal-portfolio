@@ -1,86 +1,29 @@
-# ✨ Janvi Gurnani | Personal Portfolio
+# Janvi Gurnani | Personal Portfolio
 
-<p align="center">
-  <strong>Turning Ideas Into Creative Web Experiences 💻</strong>
-</p>
+A responsive student portfolio website built with HTML and CSS.
 
-<p align="center">
-  BCA First-Year Student | Aspiring Web Developer
-</p>
+## Sections
+- Home: introduction and quick links
+- About: education and learning journey
+- Skills: current technical and creative skills
+- Assignments: a separate page featuring 11 coursework projects
+- Contact: email and contact information
 
----
+## Technologies
+- HTML5
+- CSS3
+- Google Fonts
+- Font Awesome
 
-## 🌸 About My Portfolio
+## Run locally
+1. Download or extract this repository.
+2. Open `index.html` in a browser, or use Live Server in VS Code.
+3. Open **My Assignments** to view all 11 project cards.
 
-Welcome to my personal portfolio!
+## Project structure
+- `index.html` — portfolio home page
+- `style.css` — shared responsive styling
+- `Assignment_Page.html` — all 11 assignments
+- `assets/` — assignment files and supporting assets
 
-I'm **Janvi Gurnani**, a first-year BCA student at **Dezyne École Collège, Ajmer**. I am passionate about web development and enjoy transforming creative ideas into beautiful and responsive web pages.
-
-This portfolio represents my learning journey, technical skills, assignments, and creativity in the world of web development.
-
-## 🚀 What You'll Find Here
-
-- 🏠 **Home:** A quick introduction about me.
-- 👩‍💻 **About:** My educational background and learning journey.
-- 🛠️ **Skills:** Technologies and tools I'm learning.
-- 📚 **Assignments:** My HTML and CSS projects.
-- 📩 **Contact:** Ways to connect with me.
-
-## 💻 My Tech Stack
-
-| Technology | Level |
-|---|---|
-| HTML5 | Learning |
-| CSS3 | Learning |
-| Basic Computer | Basic |
-| Canva | Basic |
-| C Programming | Learning |
-| Git & GitHub | Learning |
-
-## 🎨 Features
-
-- Clean and modern portfolio design
-- Attractive blue-themed interface
-- Responsive layout
-- Smooth hover effects and animations
-- Creative hero section
-- Skills showcase
-- Assignment cards
-- Contact information section
-
-## 📂 Project Structure
-
-```text
-My-Portfolio/
-│
-├── index.html
-├── style.css
-└── README.md
-```
-
-## 🎯 My Learning Journey
-
-I'm continuously improving my web development skills through practical assignments and creative projects.
-
-My current focus is on:
-- Building responsive websites
-- Improving HTML and CSS skills
-- Exploring creative layouts and animations
-- Learning programming fundamentals
-- Understanding GitHub and website deployment
-
-## 📬 Let's Connect!
-
-- **GitHub:** [Visit My GitHub](https://github.com/gurnanij27-droid)
-- **Email:** gurnanij27@gmail.com
-- **LinkedIn:** [Connect With Me](https://www.linkedin.com/)
-
----
-
-<p align="center">
-  <strong>✨ Learn • Create • Improve • Repeat ✨</strong>
-  <br>
-  Made with 💙 by Janvi Gurnani
-  <br><br>
-  © 2026 | Personal Portfolio
-</p>
+Some external fonts, icons and decorative photos load from the internet.

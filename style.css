@@ -817,7 +817,7 @@ nav li:last-child a:hover{
 }
 
 form {
-    height: 100vh;
+    height: 94vh;
     margin-right: 10%;
     background: var(--white);
     border-radius: 26px;
@@ -1347,52 +1347,20 @@ footer
   }
 }
 
-/* Tablet Responsive */
-@media screen and (max-width: 768px) {
 
-    .container {
-        width: 95%;
-    }
-
-    .assignment-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
-
-    h1 {
-        font-size: 30px;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-
+/* ===== Responsive fixes (added; nothing above is changed) ===== */
+@media(max-width:900px){
+  form{ height:auto; margin-right:0; }
 }
-
-/* Mobile Responsive */
-@media screen and (max-width: 480px) {
-
-    .container {
-        width: 100%;
-        padding: 10px;
-    }
-
-    .assignment-grid {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    .assignment-card {
-        width: 100%;
-    }
-
-    h1 {
-        font-size: 24px;
-    }
-
-    body {
-        overflow-x: hidden;
-    }
-
+@media(min-width:651px) and (max-width:900px){
+  .oval{ width:100%; right:0; }
+  .circle{ width:170px; height:170px; }
+}
+@media(max-width:420px){
+  .navbar{ padding-left:8px; padding-right:8px; }
+  nav ul{ gap:0; }
+  nav a{ font-size:.76rem; padding:7px 8px; }
+}
+@media(max-width:359px){
+  .right h1{ font-size:3.6rem; }
 }

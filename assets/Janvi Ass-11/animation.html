@@ -264,6 +264,19 @@
             box-sizing: border-box;
         }
     </style>
+<style>
+/* Responsive only - added for small screens */
+@media(max-width:1024px){
+ .con{ height:auto; }
+ .top{ height:auto; flex-wrap:wrap; gap:45px 20px; padding:40px 10px 60px; }
+ h3,h2{ position:static; }
+ h3{ padding:10px; }
+ .bottom{ height:auto; flex-direction:column; gap:30px; padding:25px 10px; }
+ .sq{ flex:none; }
+ .a{ width:100%; max-width:350px; flex-wrap:wrap; align-content:center; }
+ .a h2{ width:100%; text-align:center; margin-bottom:40px; font-size:20px; }
+}
+</style>
 </head>
 <body>
     <div class="con">
