@@ -817,7 +817,7 @@ nav li:last-child a:hover{
 }
 
 form {
-    height: 94vh;
+    height: 100vh;
     margin-right: 10%;
     background: var(--white);
     border-radius: 26px;
@@ -1345,6 +1345,56 @@ footer
     animation-iteration-count:1!important;
     transition-duration:.01ms!important;
   }
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .assignment-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .assignment-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .assignment-card {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
 }
 
 

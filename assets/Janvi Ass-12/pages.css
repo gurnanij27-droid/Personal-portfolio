@@ -1,0 +1,608 @@
+/* =====================================
+   COMMON SETTINGS FOR INNER PAGES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.home-page,
+.about-page,
+.temple-page,
+.fair-page,
+.contact-page {
+    padding: 20px;
+    overflow-y: auto;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =====================================
+   1. HOME PAGE
+===================================== */
+
+.home-page {
+    background: #f5eadb;
+    color: #3d2922;
+}
+
+.home-hero {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.home-hero img {
+    width: 100%;
+    height: 90%;
+    object-fit: initial;
+    filter: brightness(85%);
+}
+
+.home-overlay {
+    position: absolute;
+    top: 50%;
+    left: 6%;
+    transform: translateY(-40%);
+    color: white;
+}
+.home-overlay{
+    font-weight: bold;
+}
+.home-overlay h1 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.home-intro {
+    text-align: center;
+    padding: 35px 20px;
+    line-height: 1.8;
+}
+
+.home-page h2 {
+    color: #800000;
+    margin-bottom: 15px;
+}
+
+.home-title {
+    text-align: center;
+}
+
+.home-gallery {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.home-card {
+    flex: 1 1 180px;
+    background: #f5eadb;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-7px);
+}
+
+.home-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.home-card h3 {
+    color: #800000;
+    margin: 12px 0 8px;
+}
+
+.home-card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.home-quote {
+    background: #800000;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.home-quote h2 {
+    color: white;
+}
+
+
+/* =====================================
+   2. ABOUT PAGE
+===================================== */
+
+.about-page {
+    background: #f5eadb;
+    color: #46342a;
+    font-family: Georgia, serif;
+}
+
+.about-header {
+    text-align: center;
+    padding: 30px 10px;
+    border-bottom: 2px solid #a77b52;
+    line-height: 1.7;
+}
+
+.about-header h1 {
+    font-size: 38px;
+    color: #702d20;
+    margin: 12px 0;
+}
+
+.about-story {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.about-story img {
+    flex: 1 1 220px;
+    width: 40%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 45% 45% 12px 12px;
+}
+
+.about-story div {
+    flex: 1 1 220px;
+    line-height: 1.8;
+}
+
+.about-story h2 {
+    color: #702d20;
+    margin-bottom: 12px;
+}
+
+.about-title {
+    text-align: center;
+    color: #702d20;
+    margin: 30px 0 20px;
+}
+
+.about-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.about-feature {
+    flex: 1 1 160px;
+    background: #fffaf2;
+    padding: 20px;
+    border-top: 4px solid #a66b42;
+    box-shadow: 0 4px 10px #0001;
+}
+
+.about-feature span {
+    color: #a66b42;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.about-feature h3 {
+    margin: 12px 0;
+    color: #702d20;
+}
+
+.about-feature p {
+    line-height: 1.7;
+}
+
+.about-end {
+    text-align: center;
+    background: #702d20;
+    color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+.about-end h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   3. TEMPLES PAGE
+===================================== */
+
+.temple-page {
+    background: #fffaf4;
+    color: #44332c;
+}
+
+.temple-heading {
+    text-align: center;
+    padding: 30px 10px;
+    background: #762d24;
+    color: white;
+    border-radius: 12px;
+}
+
+.temple-heading h1 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.temple-list {
+    margin-top: 25px;
+}
+
+.temple-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #f3e5d5;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    flex-wrap: wrap;
+    transition: 0.3s;
+}
+
+.temple-card:hover {
+    box-shadow: 0 6px 15px #0002;
+}
+
+.temple-card img {
+    width: 42%;
+    min-width: 180px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.temple-card div {
+    flex: 1;
+    line-height: 1.8;
+}
+
+.temple-card h2 {
+    color: #762d24;
+    margin-bottom: 12px;
+}
+
+.temple-card.reverse {
+    flex-direction: row-reverse;
+}
+
+
+/* FAIR PAGE */
+
+.fair.page {
+    background: #f5eadb;
+    color: #4b3025;
+    padding: 30px;
+    border-radius: 12px;
+    font-family: Georgia, serif;
+}
+
+/* SMALL HEADING */
+
+.fair .small {
+    color: #800000;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* MAIN HEADING */
+
+.fair h1 {
+    color: #800000;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+/* LINE */
+
+.fair .line {
+    width: 100%;
+    height: 2px;
+    background: #a77d50;
+    margin: 20px 0;
+}
+
+/* INTRODUCTION */
+
+.fair .lead {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* MAIN IMAGE */
+
+.fair .wide {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0 25px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+/* SECTION HEADINGS */
+
+.fair h2 {
+    color: #800000;
+    font-size: 25px;
+    margin: 22px 0 12px;
+}
+
+/* PARAGRAPHS */
+
+.fair p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* TIMELINE */
+
+.fair .timeline {
+    padding-left: 0;
+    margin: 20px 0;
+    list-style: none;
+}
+
+.fair .timeline li {
+    list-style: none;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background: #fff7ed;
+    border-left: 4px solid #800000;
+    border-radius: 8px;
+    line-height: 1.7;
+    box-shadow: 0 4px 12px #0001;
+    transition: 0.3s;
+}
+
+.fair .timeline b {
+    color: #800000;
+    font-size: 17px;
+}
+
+/* THREE IMAGES */
+
+.fair .three {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.fair .three img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.fair .three img:hover {
+    transform: translateY(-5px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .fair.page {
+        padding: 20px;
+    }
+
+    .fair h1 {
+        font-size: 29px;
+    }
+
+    .fair .wide {
+        height: 240px;
+    }
+
+    .fair .three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .fair .three {
+        grid-template-columns: 1fr;
+    }
+
+    .fair .three img {
+        height: 210px;
+    }
+
+    .fair h1 {
+        font-size: 25px;
+    }
+}
+
+
+
+/* =====================================
+   5. CONTACT PAGE
+===================================== */
+
+.contact-page {
+    background: #f8eee7;
+    color: #46342c;
+}
+
+.contact-header {
+    text-align: center;
+    padding: 30px 10px;
+    background: #6e2923;
+    color: white;
+    border-radius: 15px;
+}
+
+.contact-header h1 {
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.contact-location {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    background: white;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0001;
+}
+
+.contact-icon {
+    font-size: 40px;
+}
+
+.contact-location h2 {
+    color: #762d24;
+    margin-bottom: 10px;
+}
+
+.contact-location p {
+    line-height: 1.7;
+}
+
+.map-btn{
+    display: inline-block;
+    background: #800000;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.map-btn:hover{
+    background: #a52a2a;
+}
+
+.contact-title {
+    text-align: center;
+    margin: 30px 0 20px;
+    color: #762d24;
+}
+
+.contact-travel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.travel-box {
+    flex: 1 1 150px;
+    text-align: center;
+    background: #ead4c3;
+    padding: 22px 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.travel-box:hover {
+    transform: translateY(-5px);
+}
+
+.travel-box span {
+    font-size: 35px;
+}
+
+.travel-box h3 {
+    color: #762d24;
+    margin: 12px 0;
+}
+
+.travel-box p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.contact-visit {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-left: 5px solid #8b392d;
+    border-radius: 8px;
+}
+
+.contact-visit h2 {
+    color: #762d24;
+    margin-bottom: 10px;
+}
+
+.contact-visit p {
+    line-height: 1.8;
+}
+
+.contact-end {
+    background: #762d24;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.contact-end h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 550px) {
+
+    .home-overlay h1 {
+        font-size: 28px;
+    }
+
+    .about-story img {
+        width: 100%;
+    }
+
+    .temple-card,
+    .temple-card.reverse {
+        flex-direction: column;
+    }
+
+    .temple-card img {
+        width: 100%;
+    }
+
+    .fair-intro img {
+        width: 100%;
+    }
+
+    .fair-activities {
+        grid-template-columns: 1fr;
+    }
+}
