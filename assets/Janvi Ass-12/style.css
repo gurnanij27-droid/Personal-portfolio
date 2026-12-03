@@ -166,7 +166,7 @@ a {
 
 .icon a:hover {
     background: white;
-    color: #800000;
+    color: rgb(128, 0, 0);
     transform: translateY(-6px) scale(1.1);
     box-shadow: 0 8px 18px rgba(0,0,0,.45);
 }

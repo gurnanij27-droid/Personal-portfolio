@@ -1,0 +1,373 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: o;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    background: rgb(223, 224, 219);
+    color: rgb(17, 17, 17);
+}
+
+/* ---------- NAVBAR ---------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 500;
+    color: rgb(17, 17, 17);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 700;
+    color: rgb(17, 17, 17);
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.insta {
+    font-size: 14px;
+    margin-left: 6px;
+}
+
+/* ---------- MAIN SECTION ---------- */
+.main-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+
+}
+
+/* PROFILE PHOTO */
+.profile-photo {
+    width: 45%;
+    height: 700px;
+    background: rgb(0, 0, 0);
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* INTRO TEXT */
+.hello-text {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.text-line {
+    flex: 1;
+    height: 1px;
+    background: rgb(17, 17, 17);
+}
+
+.intro-text h1 {
+    font-size: 65px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.intro-text h1 b {
+    font-weight: 700;
+}
+
+/* ARROW */
+.arrow {
+    display: block;
+    width: fit-content;
+    margin: 28px auto 0;
+    padding: 6px;
+    color: black;
+    font-size: 60px;
+}
+.arrow:hover {
+    transform: translateY(6px);
+}
+
+/* ---------- RECENT WORK ---------- */
+.recent-work {
+    padding: 90px 32px 60px;
+    width: 100%;
+}
+
+.recent-work h2 {
+    text-align: center;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 55px;
+}
+
+.work-gallery {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.work-gallery img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    transition: opacity .3s ease;
+}
+
+.work-gallery img:hover {
+    opacity: .85;
+}
+
+/* STICKY NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgb(223, 224, 219);
+}
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 28px 32px 30px;
+    background: rgb(43, 41, 41);
+    color: rgb(255, 255, 255);
+}
+
+/* LEFT SIDE */
+.footer-about {
+    max-width: 320px;
+}
+
+.footer-about h3 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.footer-about p {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.footer-about a {
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+}
+
+/* RIGHT SIDE */
+.footer-form {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+}
+
+/* NEWSLETTER FORM */
+.newsletter {
+    display: flex;
+    gap: 6px;
+}
+
+.newsletter input {
+    width: 170px;
+    height: 42px;
+    padding: 0 20px;
+    font-family: inherit;
+    font-size: 13px;
+    background: rgb(255, 255, 255);
+    border: none;
+}
+
+.newsletter button {
+    width: 78px;
+    height: 42px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    background: transparent;
+    border: 1px solid rgb(255, 255, 255);
+    cursor: pointer;
+    transition: background .3s ease, color .3s ease;
+}
+
+.newsletter button:hover {
+    background: rgb(255, 255, 255);
+    color: rgb(43, 41, 41);
+}
+
+.f-insta {
+    margin-top: 102px;
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+}
+
+
+/* ---------- TABLET RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+
+    .main-section {
+        gap: 30px;
+    }
+
+    .profile-photo {
+        width: 45%;
+        height: 550px;
+    }
+
+    .intro-text h1 {
+        font-size: 48px;
+    }
+
+    .work-gallery img {
+        height: 400px;
+    }
+
+    .recent-work {
+        padding: 70px 25px 40px;
+    }
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .main-section {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .profile-photo {
+        width: 100%;
+        height: 450px;
+    }
+
+    .intro-text {
+        width: 100%;
+    }
+
+    .hello-text {
+        font-size: 18px;
+    }
+
+    .intro-text h1 {
+        font-size: 42px;
+    }
+
+    .arrow {
+        font-size: 55px;
+        margin-top: 20px;
+    }
+
+    .recent-work {
+        padding: 60px 20px 30px;
+    }
+
+    .work-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .work-gallery img {
+        height: 350px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 20px;
+    }
+
+    .footer-form {
+        flex-wrap: wrap;
+    }
+
+    .f-insta {
+        margin-top: 10px;
+    }
+}
+
+/* ---------- SMALL MOBILE ---------- */
+@media (max-width: 480px) {
+
+    header {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .profile-photo {
+        height: 350px;
+    }
+
+    .intro-text h1 {
+        font-size: 34px;
+    }
+
+    .work-gallery img {
+        height: 280px;
+    }
+
+    .newsletter input {
+        width: 150px;
+    }
+
+    .newsletter button {
+        width: 75px;
+    }
+}
