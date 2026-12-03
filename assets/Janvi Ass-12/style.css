@@ -210,3 +210,18 @@ a {
         min-height: 70px;
     }
 }
+@media screen and (min-width: 601px) and (max-width: 992px) {
+
+    .container {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .card {
+        width: 48%;
+    }
+
+}
