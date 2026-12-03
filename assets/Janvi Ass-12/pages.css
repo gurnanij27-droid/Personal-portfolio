@@ -8,11 +8,7 @@
     box-sizing: border-box;
 }
 
-.home-page,
-.about-page,
-.temple-page,
-.fair-page,
-.contact-page {
+.home-page,.about-page,.temple-page,.fair-page,.contact-page {
     padding: 20px;
     overflow-y: auto;
     font-family: Arial, sans-serif;
@@ -24,8 +20,8 @@
 ===================================== */
 
 .home-page {
-    background: #f5eadb;
-    color: #3d2922;
+    background: rgb(245, 234, 219);
+    color: rgb(61, 41, 34);
 }
 
 .home-hero {
@@ -64,7 +60,7 @@
 }
 
 .home-page h2 {
-    color: #800000;
+    color: rgb(128, 0, 0);
     margin-bottom: 15px;
 }
 
@@ -80,7 +76,7 @@
 
 .home-card {
     flex: 1 1 180px;
-    background: #f5eadb;
+    background: rgb(245, 234, 219);
     padding: 12px;
     border-radius: 12px;
     box-shadow: 0 4px 12px #0002;
@@ -99,7 +95,7 @@
 }
 
 .home-card h3 {
-    color: #800000;
+    color: rgb(128, 0, 0);
     margin: 12px 0 8px;
 }
 
@@ -109,7 +105,7 @@
 }
 
 .home-quote {
-    background: #800000;
+    background: rgb(128, 0, 0);
     color: white;
     text-align: center;
     padding: 30px 15px;
@@ -127,21 +123,21 @@
 ===================================== */
 
 .about-page {
-    background: #f5eadb;
-    color: #46342a;
+    background: rgb(245, 234, 219);
+    color: rgb(70, 52, 42);
     font-family: Georgia, serif;
 }
 
 .about-header {
     text-align: center;
     padding: 30px 10px;
-    border-bottom: 2px solid #a77b52;
+    border-bottom: 2px solid rgb(167, 123, 82);
     line-height: 1.7;
 }
 
 .about-header h1 {
     font-size: 38px;
-    color: #702d20;
+    color: rgb(112, 45, 32);
     margin: 12px 0;
 }
 
@@ -167,13 +163,13 @@
 }
 
 .about-story h2 {
-    color: #702d20;
+    color: rgb(112, 45, 32);
     margin-bottom: 12px;
 }
 
 .about-title {
     text-align: center;
-    color: #702d20;
+    color: rgb(112, 45, 32);
     margin: 30px 0 20px;
 }
 
@@ -185,21 +181,21 @@
 
 .about-feature {
     flex: 1 1 160px;
-    background: #fffaf2;
+    background: rgb(255, 250, 242);
     padding: 20px;
-    border-top: 4px solid #a66b42;
-    box-shadow: 0 4px 10px #0001;
+    border-top: 4px solid rgb(166, 107, 66);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.067);
 }
 
 .about-feature span {
-    color: #a66b42;
+    color: rgb(166, 107, 66);
     font-size: 28px;
     font-weight: bold;
 }
 
 .about-feature h3 {
     margin: 12px 0;
-    color: #702d20;
+    color: rgb(112, 45, 32);
 }
 
 .about-feature p {
@@ -208,7 +204,7 @@
 
 .about-end {
     text-align: center;
-    background: #702d20;
+    background: rgb(112, 45, 32);
     color: white;
     padding: 25px;
     margin-top: 30px;
@@ -226,14 +222,14 @@
 ===================================== */
 
 .temple-page {
-    background: #fffaf4;
-    color: #44332c;
+    background: rgb(255, 250, 244);
+    color: rgb(68, 51, 44);
 }
 
 .temple-heading {
     text-align: center;
     padding: 30px 10px;
-    background: #762d24;
+    background: rgb(118, 45, 36);
     color: white;
     border-radius: 12px;
 }
@@ -251,7 +247,7 @@
     display: flex;
     align-items: center;
     gap: 20px;
-    background: #f3e5d5;
+    background: rgb(243, 229, 213);
     padding: 15px;
     margin-bottom: 20px;
     border-radius: 15px;
@@ -277,7 +273,7 @@
 }
 
 .temple-card h2 {
-    color: #762d24;
+    color: rgb(118, 45, 36);
     margin-bottom: 12px;
 }
 
@@ -289,8 +285,8 @@
 /* FAIR PAGE */
 
 .fair.page {
-    background: #f5eadb;
-    color: #4b3025;
+    background: rgb(245, 234, 219);
+    color: rgb(75, 48, 37);
     padding: 30px;
     border-radius: 12px;
     font-family: Georgia, serif;
@@ -299,7 +295,7 @@
 /* SMALL HEADING */
 
 .fair .small {
-    color: #800000;
+    color: rgb(128, 0, 0);
     font-size: 15px;
     font-weight: bold;
     letter-spacing: 3px;
@@ -310,7 +306,7 @@
 /* MAIN HEADING */
 
 .fair h1 {
-    color: #800000;
+    color: rgb(128, 0, 0);
     font-size: 38px;
     margin: 10px 0;
 }
@@ -320,7 +316,7 @@
 .fair .line {
     width: 100%;
     height: 2px;
-    background: #a77d50;
+    background: rgb(167, 125, 80);
     margin: 20px 0;
 }
 
@@ -346,7 +342,7 @@
 /* SECTION HEADINGS */
 
 .fair h2 {
-    color: #800000;
+    color: rgb(128, 0, 0);
     font-size: 25px;
     margin: 22px 0 12px;
 }
@@ -370,16 +366,16 @@
     list-style: none;
     padding: 12px 15px;
     margin-bottom: 12px;
-    background: #fff7ed;
-    border-left: 4px solid #800000;
+    background: rgb(255, 247, 237);
+    border-left: 4px solid rgb(128, 0, 0);
     border-radius: 8px;
     line-height: 1.7;
-    box-shadow: 0 4px 12px #0001;
+    box-shadow: 0 4px 12px oklch(0% 0 0 / 0.067);
     transition: 0.3s;
 }
 
 .fair .timeline b {
-    color: #800000;
+    color: rgb(128, 0, 0);
     font-size: 17px;
 }
 
@@ -398,7 +394,7 @@
     object-fit: cover;
     border-radius: 10px;
     transition: 0.3s;
-    box-shadow: 0 4px 12px #0002;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.133);
 }
 
 .fair .three img:hover {
@@ -448,14 +444,14 @@
 ===================================== */
 
 .contact-page {
-    background: #f8eee7;
-    color: #46342c;
+    background: rgb(248, 238, 231);
+    color: rgb(70, 52, 44);
 }
 
 .contact-header {
     text-align: center;
     padding: 30px 10px;
-    background: #6e2923;
+    background: rgb(110, 41, 35);
     color: white;
     border-radius: 15px;
 }
@@ -473,7 +469,7 @@
     background: white;
     margin-top: 25px;
     border-radius: 12px;
-    box-shadow: 0 4px 12px #0001;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.067);
 }
 
 .contact-icon {
@@ -481,7 +477,7 @@
 }
 
 .contact-location h2 {
-    color: #762d24;
+    color: rgb(118, 45, 36);
     margin-bottom: 10px;
 }
 
@@ -491,7 +487,7 @@
 
 .map-btn{
     display: inline-block;
-    background: #800000;
+    background: rgb(128, 0, 0);
     color: white;
     padding: 12px 25px;
     text-decoration: none;
@@ -501,13 +497,13 @@
 }
 
 .map-btn:hover{
-    background: #a52a2a;
+    background: rgb(165, 42, 42);
 }
 
 .contact-title {
     text-align: center;
     margin: 30px 0 20px;
-    color: #762d24;
+    color: rgb(118, 45, 36);
 }
 
 .contact-travel {
@@ -519,7 +515,7 @@
 .travel-box {
     flex: 1 1 150px;
     text-align: center;
-    background: #ead4c3;
+    background: rgb(234, 212, 195);
     padding: 22px 15px;
     border-radius: 12px;
     transition: 0.3s;
@@ -534,7 +530,7 @@
 }
 
 .travel-box h3 {
-    color: #762d24;
+    color: rgb(118, 45, 36);
     margin: 12px 0;
 }
 
@@ -547,12 +543,12 @@
     background: white;
     padding: 25px;
     margin-top: 25px;
-    border-left: 5px solid #8b392d;
+    border-left: 5px solid rgb(139, 57, 45);
     border-radius: 8px;
 }
 
 .contact-visit h2 {
-    color: #762d24;
+    color: rgb(118, 45, 36);
     margin-bottom: 10px;
 }
 
@@ -561,7 +557,7 @@
 }
 
 .contact-end {
-    background: #762d24;
+    background: rgb(118, 45, 36);
     color: white;
     text-align: center;
     padding: 30px 15px;
