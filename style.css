@@ -715,21 +715,21 @@ nav li:last-child a:hover{
   content:'';
   position:absolute;
   inset:0;
-  background:linear-gradient(90deg,rgba(15,28,68,.85),rgba(15,28,68,.15));
+  background:linear-gradient(90deg, rgba(15,28,68,.45), rgba(15,28,68,.05));
 }
 
 .banner img{
   width:100%;
   height:100%;
   object-fit:cover;
-  opacity:.7;
+  opacity:.9;
 }
 
 .banner-text{
   position:absolute;
   z-index:1;
   left:6%;
-  top:50%;
+  top:65%;
   transform:translateY(-50%);
   color:rgb(255, 255, 255);
 }
@@ -741,6 +741,7 @@ nav li:last-child a:hover{
 .banner-text p{
   color:rgb(231, 236, 250);
   font-size:1.05rem;
+  margin-top: 12px;
 }
 
 .contact-grid{
@@ -749,11 +750,11 @@ nav li:last-child a:hover{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:55px;
-  align-items:center;
+  align-items:start;
 }
 
 .left{
-  padding:0;
+  padding:42px;
 }
 
 .left .info{
