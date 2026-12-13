@@ -7,6 +7,7 @@
 <p align="center">
   BCA First-Year Student | Aspiring Web Developer
 </p>
+https://gurnanij27-droid.github.io/Personal-portfolio/
 
 ---
 
