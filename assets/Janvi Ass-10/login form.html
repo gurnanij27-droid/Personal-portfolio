@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="signup.html">
+    <title>Login | Form</title>
     <style>
         *{
             margin: 0;
@@ -13,81 +12,92 @@
         }
         body{
             height: 100vh;
+            background: linear-gradient(90deg,skyblue,purple);
             display: flex;
-            justify-content: center;
             align-items: center;
-            background:linear-gradient(90deg,skyblue,purple);
+            justify-content: center;
         }
         form{
             height: 80%;
             width: 30%;
-            border-radius: 10px; 
+            max-width: 1000px;
             background-color: white;
+            border-radius: 10px;
         }
-        .email,.password,.login{
-            /* border: 1px solid black; */
-            width: 80%;
+        .email,.pass,.login{
             height: 20%;
+            width: 80%;
             margin: auto;
-            margin-top: 5%;
+            margin-top: 3%;
+            /* border: 1px solid black; */
         }
         h1{
-            height: 10%;
             margin-top: 5%;
+            height: 10%;
         }
         input{
-            margin-top: 5%;
-            width: 100%;
             height: 50%;
+            width: 100%;
+            margin-top: 5%;
+            border-radius: 10px;
+            border: 1px solid black;
+            text-align: center;
         }
         p{
             margin-top: 5%;
         }
-        #login{
-            background:linear-gradient(90deg,skyblue,purple);
-            border: none;
-            border-radius: 10px;
+        #log{
+            background: linear-gradient(90deg,skyblue,purple);
             color: white;
+            border: none;
         }
-        .password>p{
-            color: grey;
+        .pass p{
+            color: gray;
             font-style: italic;
         }
-        .login>p{
+        .login p{
             text-align: center;
+            margin-top: 10%;
         }
         a{
             text-decoration: none;
             font-style: italic;
         }
-
+        
+        @media (max-width:1120px) {
+            form{
+                width: 50%;
+            }
+        }
+        @media (max-width:680px) {
+            form{
+                width: 65%;
+            }
+        }
+        @media (max-width:460px) {
+            form{
+                width: 80%;
+            }
+            
+        }
     </style>
-<style>
-/* Responsive only - added for small screens */
-@media(max-width:768px){
- body{ height:auto; min-height:100vh; padding:20px 0; }
- form{ width:90%; max-width:420px; height:auto; padding:20px 0; }
- h1,.email,.password,.login{ height:auto; }
- input{ height:44px; }
-}
-</style>
 </head>
 <body>
-        <form action="">
-            <h1 align="center">LOGIN FORM</h1>
-            <div class="email">
-                <label for=""> Email or phone</label>
-                <input type="email" placeholder="xyz@gmail.com">
-            </div>
-             <div class="password">
-                <label for=""> password</label>
-                <input type="password" placeholder="xyz@123">
-                <p>Forgot password ?</p>
-            </div>
-            <div class="login">
-                <input type="button" value="log in" id="login">
-                <p>Not a member ? <a href="signup.html"> sign up</a></p>
-            </div>
-        </form>
+    <form action="">
+        <h1 align="center">Log-In</h1>
+        <div class="email">
+            <label for="">Email</label>
+            <input type="email" placeholder="xyz@gmail.com"><br>
+        </div>
+        <div class="pass">
+            <label for="">Password</label>
+            <input type="password" placeholder="Enter password"><br>
+            <p>Forget Password?</p>
+        </div>
+        <div class="login">
+            <input type="button" value="Login" id="log">
+            <p>Not a Member ? <a href="signup.html">Sign UP</a></p>
+        </div>
+    </form>
 </body>
 </html>

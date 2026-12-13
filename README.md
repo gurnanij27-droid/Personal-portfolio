@@ -9,7 +9,6 @@
 </p>
 
 ---
-https://gurnanij27-droid.github.io/Personal-portfolio/
 
 ## 🌸 About My Portfolio
 
