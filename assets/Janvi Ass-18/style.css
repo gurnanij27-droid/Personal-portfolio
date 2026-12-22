@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    height: 10vh;
+    width: 100%;
+    padding: 0 5%;
+    background-color: rgb(57,57,93);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h1 span {
+    color: rgb(127,219,127);
+}
+
+ul {
+    height: 100%;
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+li {
+    padding: 10px 15px;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    position: relative;
+}
+
+nav ul li a.home {
+    color: green;
+    font-weight: bold;
+}
+
+li a::after {
+    content: "";
+    height: 3px;
+    width: 0;
+    background-color: rgb(127,219,127);
+    position: absolute;
+    left:50% ;
+    bottom: -8px;
+    transition: 0.4s;
+}
+
+li a:hover::after {
+    width: 100%;
+    left:0;
+}
+
+#button {
+    display: none;
+}
+
+.BOX {
+    width: 35px;
+    height: 30px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.BOX span {
+    height: 4px;
+    width: 100%;
+    background-color: white;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+/* Welcome */
+
+h3 {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 35px;
+    color: rgb(57,57,93);
+}
+
+/* Mobile View */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        height: 12vh;
+    }
+
+    .BOX {
+        display: flex;
+    }
+
+    ul {
+        position: absolute;
+        top: 12vh;
+        left: 0;
+        width: 100%;
+        height: 0;
+        background-color: rgb(35,35,55);
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        overflow: hidden;
+        transition: height 0.4s;
+    }
+
+    ul li {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    #button:checked ~ ul {
+        height: 270px;
+    }
+
+    #button:checked + .BOX span:nth-child(1) {
+        transform: rotate(45deg) translate(9px, 9px);
+    }
+
+    #button:checked + .BOX span:nth-child(2) {
+        opacity: 0;
+    }
+
+    #button:checked + .BOX span:nth-child(3) {
+        transform: rotate(-45deg) translate(9px, -9px);
+    }
+}
